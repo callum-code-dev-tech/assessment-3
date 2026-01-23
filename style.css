@@ -2,3 +2,26 @@ img{
     height: 30vh;
     width: auto;
 }
+
+chips{
+    position: absolute;
+    top: 50vh;
+    width: 100px;
+    height: 100px;
+}
+
+}
+[
+    {
+        "id": 1,
+        "name": "Auto-Clicker",
+        "cost": 100,
+        "increase": 1
+    },
+    {
+        "id": 2,
+        "name": "chocolate-chips",
+        "cost": 150,
+        "increase": 5
+    }
+]
